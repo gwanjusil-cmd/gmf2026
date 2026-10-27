@@ -48,7 +48,7 @@ export const artists: Artist[] = [
     nameEn: "nib archieve",
     role: "Singer Songwriter",
     bio: "모든 여정의 기록, 닙아카이브 입니다.",
-    video: "https://www.youtube.com/watch?v=PRwQ36Xddpw",
+    video: "",
     videoFrame: { scale: 2.7, raise: 58 },
     tone: "radial-gradient(130% 100% at 18% 0%,rgba(255, 255, 255, 0.67) 0%, #f7f4ef 46%, #efe8df 100%)",
     theme: {
@@ -68,17 +68,17 @@ export const artists: Artist[] = [
       {
         id: "nib-1",
         title: "쓸모없긴",
-        src: "https://www.youtube.com/watch?v=jfj4WeUjoPo&list=RDjfj4WeUjoPo&start_radio=1&controls=0",
+        src: "",
       },
       {
         id: "nib-2",
         title: "해넘이",
-        src: "https://www.youtube.com/watch?v=1lsMNSuFm9U&list=OLAK5uy_kYKX-9RSfeFliKNrygYySqsupInjNdBMU&start_radio=1&controls=0",
+        src: "",
       },
       {
         id: "nib-3",
         title: "나의작은모습",
-        src: "https://www.youtube.com/watch?v=apm89gILMNU&list=OLAK5uy_kYKX-9RSfeFliKNrygYySqsupInjNdBMU&start_radio=1&controls=0",
+        src: "",
       },
     ],
   },
@@ -89,8 +89,7 @@ export const artists: Artist[] = [
     nameEn: "For The Poet",
     role: "Band",
     bio: "보컬의 ’신경우‘가 통기타로 작사/작곡하고 메인 기타리스트 ‘신승헌’, 드러머 ‘이범희’와 함께 음악을 만들어가고 있는 포크 록 밴드입니다.일상의 감정과 순간들을 담담한 언어로 노래하며, 이야기 중심의 가사와 균형 잡힌 밴드 사운드를 바탕으로 무대 위에서 진심을 전하고자 합니다.",
-    video:
-      "https://www.youtube.com/watch?v=brZbUmcku-E&list=RDbrZbUmcku-E&start_radio=1",
+    video: "",
     tone: "radial-gradient(130% 100% at 82% 0%, #ffffff 0%, #f3f6f8 48%, #e6ebf0 100%)",
     links: {
       soundcloud: "",
@@ -102,17 +101,17 @@ export const artists: Artist[] = [
       {
         id: "Poet-1",
         title: "사랑하네",
-        src: "https://www.youtube.com/watch?v=UqTbCWr4N0Q&list=OLAK5uy_mQhSk6EjBnaC-PJ1w_FXFaB1_wfRlHD8k&start_radio=1&controls=0",
+        src: "",
       },
       {
         id: "Poet-2",
         title: "느린박자",
-        src: "https://www.youtube.com/watch?v=q8f9ec817VY&list=OLAK5uy_n2Iqnek53xlboidc31t1tmGRlN1UqskUU&start_radio=1&controls=0",
+        src: "",
       },
       {
         id: "Poet-3",
         title: "12월",
-        src: "https://www.youtube.com/watch?v=NYANyvldoik&list=OLAK5uy_n2Iqnek53xlboidc31t1tmGRlN1UqskUU&start_radio=1&controls=0",
+        src: "",
       },
     ],
   },
@@ -123,8 +122,7 @@ export const artists: Artist[] = [
     nameEn: "onee",
     role: "Singer Songwriter",
     bio: "싱어송라이터 원니는 지나온 시간과 버텨온 마음에 대해 노래한다. 포크를 기반으로 록, 블루스, 컨트리 등 다양한 음악적 색채를 넘나들며, 개인의 이야기에서 출발해 우리 모두의 삶에 닿는 노래를 만든다. 담담하면서도 때로는 거칠고 자유로운 목소리로, 살아가는 일의 애틋함과 그 안의 희망을 전한다.",
-    video:
-      "https://www.youtube.com/watch?v=6mOfuxo1Z9Q&list=RD6mOfuxo1Z9Q&start_radio=1",
+    video: "",
     tone: "radial-gradient(130% 100% at 30% 8%, #ffffff 0%, #f8f4f2 50%, #f0e6e1 100%)",
     links: {
       soundcloud: "",
@@ -136,17 +134,17 @@ export const artists: Artist[] = [
       {
         id: "onee-1",
         title: "슈바빙 사람들",
-        src: "https://www.youtube.com/watch?v=Sw14kFGoOTI&list=OLAK5uy_lfhAD8la2aUBpVPju_sl92TcmC8fdfGIA&start_radio=1&controls=0",
+        src: "",
       },
       {
         id: "onee-2",
         title: "나는나로",
-        src: "https://www.youtube.com/watch?v=J6JHHy8lWi0&list=OLAK5uy_lfhAD8la2aUBpVPju_sl92TcmC8fdfGIA&start_radio=1&controls=0",
+        src: "",
       },
       {
         id: "onee-3",
         title: "애플함정",
-        src: "https://www.youtube.com/watch?v=OxctFZEvMbU&list=OLAK5uy_lfhAD8la2aUBpVPju_sl92TcmC8fdfGIA&start_radio=1&controls=0",
+        src: "",
       },
     ],
   },
@@ -157,8 +155,7 @@ export const artists: Artist[] = [
     nameEn: "zzlleun",
     role: "Singer Songwriter",
     bio: "안녕하세요 들여다보고 싶은 이야기를 노래하는 싱어송라이터 이재은입니다!",
-    video:
-      "https://www.youtube.com/watch?v=sHYHp1z34jc&list=RDsHYHp1z34jc&start_radio=1",
+    video: "",
     tone: "radial-gradient(130% 100% at 70% 0%, #ffffff 0%, #f4f7f5 50%, #e5eeea 100%)",
     links: {
       soundcloud: "",
@@ -171,17 +168,17 @@ export const artists: Artist[] = [
       {
         id: "zzlleun-1",
         title: "사랑한대",
-        src: "https://www.youtube.com/watch?v=ugkaHwjG8dw&list=RDugkaHwjG8dw&start_radio=1&controls=0",
+        src: "",
       },
       {
         id: "zzlleun-2",
         title: "묘",
-        src: "https://www.youtube.com/watch?v=4Eu_kNbnisw&list=RD4Eu_kNbnisw&start_radio=1&controls=0",
+        src: "",
       },
       {
         id: "zzlleun-3",
         title: "그냥 날",
-        src: "https://www.youtube.com/watch?v=SDR7sXtIxhU&list=RDSDR7sXtIxhU&start_radio=1&controls=0",
+        src: "",
       },
     ],
   },
@@ -192,7 +189,7 @@ export const artists: Artist[] = [
     nameEn: "gugu",
     role: "Band",
     bio: "안녕하세요 저는 99%는 제가 채울 테니 나머지 1%는 여러분들이 채워주세요 라는 슬러건으로  활동중인 밴드형 싱어송라이터 ‘구구’ 라고 합니다.",
-    video: "https://www.youtube.com/watch?v=Lqkl9Y5A4Eo",
+    video: "",
     tone: "radial-gradient(130% 100% at 40% 0%, #ffffff 0%, #f6f5f8 48%, #ebe8f0 100%)",
     links: {
       soundcloud: "",
@@ -205,17 +202,17 @@ export const artists: Artist[] = [
       {
         id: "gugu-1",
         title: "엉망진창",
-        src: "https://www.youtube.com/watch?v=Z9YXXAuNPJw&list=RDZ9YXXAuNPJw&start_radio=1&controls=0",
+        src: "",
       },
       {
         id: "gugu-2",
         title: "순애",
-        src: "https://www.youtube.com/watch?v=dGS_aAN7dLA&list=RDdGS_aAN7dLA&start_radio=1&controls=0",
+        src: "",
       },
       {
         id: "gugu-3",
         title: "슬픈 눈",
-        src: "https://www.youtube.com/watch?v=YfwcZEoLLF0&list=OLAK5uy_nvG4MixxXKG6cSXmhVAOqoXTDJ9MekAi8&start_radio=1&controls=0",
+        src: "",
       },
     ],
   },

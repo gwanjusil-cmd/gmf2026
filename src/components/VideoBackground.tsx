@@ -42,6 +42,7 @@ export function VideoBackground({
   const videoRef = useRef<HTMLVideoElement>(null);
   const id = youtubeId(src);
   const embed = id ? youtubeEmbedUrl(id) : null;
+  const file = Boolean(src.trim()) && !embed;
   const [ready, setReady] = useState(false);
   const [failed, setFailed] = useState(false);
   const [visible, setVisible] = useState(playback === "always");
@@ -183,7 +184,7 @@ export function VideoBackground({
           tabIndex={-1}
         />
       ) : null}
-      {!embed && !failed ? (
+      {file && !failed ? (
         <video
           ref={videoRef}
           className={
