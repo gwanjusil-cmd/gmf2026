@@ -1,0 +1,241 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #070707;
+  --color-panel: #111111;
+  --color-ivory: #f4efe4;
+  --color-gold: #d4af37;
+  --color-gold-soft: #e8d48b;
+  --color-crimson: #c41e3a;
+  --color-muted: #9a9386;
+  --font-display: "Palatino Linotype", Palatino, "Times New Roman", serif;
+  --font-sans: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  background: #070707;
+  color: #f4efe4;
+  font-family: var(--font-sans);
+}
+
+body {
+  overflow: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.gold-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #d4af37, transparent);
+}
+
+.stage-shell {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.photo-frame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.photo-frame img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.music-bar {
+  animation: music-pulse 0.9s ease-in-out infinite alternate;
+}
+
+@keyframes music-pulse {
+  from {
+    transform: scaleY(0.45);
+    opacity: 0.55;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.unplugged-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: auto;
+  background:
+    radial-gradient(circle at 18% 12%, rgba(240, 176, 92, 0.28), transparent 32%),
+    radial-gradient(circle at 86% 8%, rgba(196, 92, 42, 0.22), transparent 28%),
+    linear-gradient(180deg, #6b3d24 0%, #4a2b1b 42%, #2f1c13 100%);
+  color: #f6efe4;
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+}
+
+.unplugged-glow {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(90deg, rgba(255, 214, 160, 0.05) 1px, transparent 1px),
+    linear-gradient(rgba(42, 24, 14, 0.18) 1px, transparent 1px);
+  background-size: 28px 28px, 100% 18px;
+  opacity: 0.45;
+}
+
+.unplugged-vinyl {
+  pointer-events: none;
+  position: absolute;
+  right: -70px;
+  top: 42px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at center, #d7a15a 0 10px, #1a120e 11px 18px, #2a1c16 19px 46px, #120d0b 47px 100%);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+  opacity: 0.88;
+}
+
+.unplugged-shell {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 560px);
+  margin: 0 auto;
+  padding: 36px 20px 48px;
+}
+
+.unplugged-kicker {
+  margin: 0;
+  letter-spacing: 0.28em;
+  font-size: 12px;
+  color: #f0c27a;
+}
+
+.unplugged-title {
+  margin: 10px 0 0;
+  font-family: "Palatino Linotype", Palatino, "Times New Roman", serif;
+  font-size: clamp(40px, 9vw, 58px);
+  line-height: 1.05;
+  color: #fff6ea;
+}
+
+.unplugged-lead {
+  margin: 14px 0 28px;
+  font-size: 18px;
+  line-height: 1.55;
+  color: #f3d7b4;
+}
+
+.unplugged-card {
+  padding: 24px 20px 22px;
+  border-radius: 22px;
+  background: #f7efe4;
+  color: #2c1b12;
+  box-shadow: 0 18px 40px rgba(24, 12, 8, 0.28);
+}
+
+.unplugged-note-label {
+  margin: 0 0 8px;
+  letter-spacing: 0.22em;
+  font-size: 12px;
+  color: #b45a2a;
+}
+
+.unplugged-card h2 {
+  margin: 0 0 10px;
+  font-size: 28px;
+}
+
+.unplugged-card p {
+  margin: 0 0 18px;
+  line-height: 1.55;
+}
+
+.unplugged-field {
+  display: block;
+  margin-top: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #5a3824;
+}
+
+.unplugged-field input,
+.unplugged-field textarea {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  border: 1px solid #e0c7ad;
+  border-radius: 14px;
+  background: #fffaf3;
+  color: #2c1b12;
+  padding: 14px 14px;
+  outline: none;
+}
+
+.unplugged-field textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.unplugged-field input:focus,
+.unplugged-field textarea:focus {
+  border-color: #c56a32;
+  box-shadow: 0 0 0 3px rgba(197, 106, 50, 0.16);
+}
+
+.unplugged-count,
+.unplugged-hint {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: #8a684f;
+}
+
+.unplugged-error {
+  margin: 10px 0 0;
+  color: #a33b24;
+  font-weight: 700;
+}
+
+.unplugged-button {
+  width: 100%;
+  margin-top: 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #c56a32;
+  color: #fff8ef;
+  padding: 14px 18px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.unplugged-button:disabled {
+  opacity: 0.6;
+}
+
+@media (max-width: 640px) {
+  .unplugged-vinyl {
+    display: none;
+  }
+
+  .unplugged-shell {
+    padding-top: 28px;
+  }
+}

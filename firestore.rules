@@ -1,0 +1,27 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isValidStory() {
+      let data = request.resource.data;
+      return data.keys().hasOnly(['authorName', 'story', 'enabled', 'isSample', 'createdAt', 'updatedAt'])
+        && data.authorName is string
+        && data.authorName.size() > 0
+        && data.authorName.size() <= 20
+        && data.story is string
+        && data.story.size() > 0
+        && data.story.size() <= 180
+        && data.enabled is bool
+        && data.isSample is bool
+        && data.createdAt is number
+        && data.updatedAt is number;
+    }
+
+    match /stories/{storyId} {
+      allow create: if isValidStory() && (
+        request.auth != null
+        || (request.resource.data.enabled == true && request.resource.data.isSample == false)
+      );
+      allow read, update, delete: if request.auth != null;
+    }
+  }
+}

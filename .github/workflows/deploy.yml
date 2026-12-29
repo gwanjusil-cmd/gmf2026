@@ -1,0 +1,53 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+        env:
+          VITE_FIREBASE_API_KEY: AIzaSyAFBau2jeLYJWRyQmPYyz_xeh_VqzTZXGQ
+          VITE_FIREBASE_AUTH_DOMAIN: unplugged-3bbb9.firebaseapp.com
+          VITE_FIREBASE_PROJECT_ID: unplugged-3bbb9
+          VITE_FIREBASE_STORAGE_BUCKET: unplugged-3bbb9.firebasestorage.app
+          VITE_FIREBASE_MESSAGING_SENDER_ID: "523403086233"
+          VITE_FIREBASE_APP_ID: 1:523403086233:web:994e216992b51a6484eb08
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
