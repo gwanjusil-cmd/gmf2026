@@ -42,6 +42,7 @@ jobs:
           VITE_FIREBASE_STORAGE_BUCKET: unplugged-3bbb9.firebasestorage.app
           VITE_FIREBASE_MESSAGING_SENDER_ID: "523403086233"
           VITE_FIREBASE_APP_ID: 1:523403086233:web:994e216992b51a6484eb08
+          VITE_PUBLIC_STORY_ONLY: "true"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

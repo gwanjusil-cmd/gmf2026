@@ -14,11 +14,14 @@ export function UnpluggedWritePage() {
   useEffect(() => {
     const previousOverflow = document.body.style.overflow
     const previousBackground = document.body.style.background
+    const previousTitle = document.title
     document.body.style.overflow = 'auto'
     document.body.style.background = '#3a2418'
+    document.title = '카페 언플러그드 · 올해의 사연'
     return () => {
       document.body.style.overflow = previousOverflow
       document.body.style.background = previousBackground
+      document.title = previousTitle
     }
   }, [])
 

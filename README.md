@@ -31,7 +31,7 @@ npm run preview
 
 빌드 결과물은 `dist` 폴더에 생성됩니다. 행사장 PC에서 `npm run preview`로 실행하면 됩니다.
 
-GitHub Pages 배포 주소는 [https://gwanjusil.live/](https://gwanjusil.live/) 입니다. `main`에 푸시하면 자동으로 배포됩니다. 참가자 사연 작성 화면은 [https://gwanjusil.live/#/unplugged](https://gwanjusil.live/#/unplugged) 입니다.
+GitHub Pages 배포 주소는 [https://gwanjusil.live/](https://gwanjusil.live/) 입니다. `main`에 푸시하면 자동으로 배포됩니다. 배포된 페이지는 참가자 사연 작성만 할 수 있습니다. 게임과 관리는 사회자 컴퓨터에서 `npm run dev`로 진행합니다.
 
 테스트:
 
@@ -82,7 +82,7 @@ npm test
 
 메인 화면의 **올해의 TMI 퀴즈**에서 시작합니다. 참가자가 올해 자신에게 있었던 사연을 등록하면, 사회자가 사연만 익명으로 공개하고 다른 참가자가 주인공을 구두로 맞힙니다. 정답 입력이나 자동 채점은 없습니다.
 
-1. 참가자는 **카페 언플러그드 · 참가자 사연 작성** 화면에서 이름과 사연을 남깁니다. 사회자는 **TMI 관리**에서도 사연을 등록하거나 수정할 수 있습니다.
+1. 참가자는 배포된 [https://gwanjusil.live/](https://gwanjusil.live/) 에서 이름과 사연을 남깁니다. 사회자는 로컬 앱의 **TMI 관리**에서 사연을 확인하고 수정합니다.
 2. 게임 설정에서 출제 사연 수와 랜덤 출제 여부를 확인합니다. 사연 수가 0이면 사용 중인 사연을 모두 출제합니다.
 3. 사회자 화면에서 **시작**을 누르면 사연이 공개됩니다.
 4. 참가자가 주인공을 말하면 사회자가 **A** 키로 이름을 공개합니다.
@@ -154,7 +154,7 @@ Firebase를 아직 연결하지 않으면 사연도 이전처럼 같은 브라�
 4. Firestore 데이터베이스를 만듭니다.
 5. `firestore.rules`의 규칙을 게시합니다. Firebase CLI가 있으면 `firebase deploy --only firestore:rules`를 사용하면 됩니다.
 6. 개발 서버를 다시 시작한 뒤, 사회자는 **TMI 관리**에서 로그인합니다.
-7. Authentication의 **승인된 도메인**에 `gwanjusil.live`와 `gwanjusil-cmd.github.io`를 추가합니다.
+7. 사회자 로그인은 로컬 앱에서 합니다. Authentication의 **승인된 도메인**에는 `localhost`가 있으면 됩니다.
 
 웹에 들어가는 Firebase 설정값은 공개되어도 됩니다. 사연을 지키는 것은 로그인과 Firestore 규칙입니다.
 

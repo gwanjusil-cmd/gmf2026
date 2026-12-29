@@ -1,4 +1,4 @@
-const CACHE_NAME = 'year-end-party-quiz-v3'
+const CACHE_NAME = 'year-end-party-quiz-v4'
 const BASE = new URL('./', self.location).pathname
 
 self.addEventListener('install', (event) => {

@@ -22,6 +22,7 @@ import { findDuplicateNames } from '../utils/gameLogic'
 import { revokeImageUrl } from '../services/imageCache'
 import { revokeAudioUrl } from '../services/audioCache'
 import { onAuthStateChanged, signInWithEmailAndPassword, signOut } from 'firebase/auth'
+import { isPublicStoryOnly } from '../utils/publicStoryOnly'
 
 interface AppContextValue {
   ready: boolean
@@ -108,6 +109,10 @@ export function AppProvider({ children }: { children: ReactNode }) {
   }, [])
 
   useEffect(() => {
+    if (isPublicStoryOnly()) {
+      setReady(true)
+      return
+    }
     let cancelled = false
     ;(async () => {
       try {
@@ -136,7 +141,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   }, [refresh])
 
   useEffect(() => {
-    if (!isFirebaseConfigured()) return
+    if (isPublicStoryOnly() || !isFirebaseConfigured()) return
     const auth = getFirebaseAuth()
     return onAuthStateChanged(auth, (user) => {
       setHostEmail(user?.email ?? null)
@@ -149,7 +154,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   }, [])
 
   useEffect(() => {
-    if (!usesRemoteStories() || !hostEmail) return
+    if (isPublicStoryOnly() || !usesRemoteStories() || !hostEmail) return
     setStoriesReady(false)
     return subscribeStories(
       (next) => {

@@ -1,5 +1,6 @@
 import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { AppProvider, useAppData } from './store/AppContext'
+import { isPublicStoryOnly } from './utils/publicStoryOnly'
 import { AudiencePage } from './pages/AudiencePage'
 import { GamePage } from './pages/GamePage'
 import { MainPage } from './pages/MainPage'
@@ -65,6 +66,14 @@ function HostRoutes() {
 }
 
 export default function App() {
+  if (isPublicStoryOnly()) {
+    return (
+      <AppProvider>
+        <UnpluggedWritePage />
+      </AppProvider>
+    )
+  }
+
   return (
     <HashRouter>
       <Routes>
